@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+body {
+    background: green;
+}
+
+h1 {
+    background: gray;
+    color: red;
+    text-align: center;
+    padding: 20px;
+}
+
+p {
+    background: brown;
+    color: aliceblue;
+    width: 600px;
+    height: 150px;
+    margin: 30px auto;
+    padding: 10px;
+    border: 3px solid darkblue;
+    border-radius: 15px;
+}
+
+h2 {
+    background: gray;
+    color: red;
+    text-align: center;
+    padding: 20px;
+}
+
+h3 {
+    background: gray;
+    color: red;
+    text-align: center;
+    padding: 25px;
+}
+
+li{
+    padding: 10px;
+    text-align: center;
+}
+a{
+    margin: 5px;
+    padding: 5px;
+}
+img{
+    display: block;
+    margin: 0 auto;
+    padding: 10px;
+}
+
+iframe {
+    display: block;
+    margin: auto;
+    padding: 20px;
+}
+
+video {
+    display: block;
+    margin: auto;
+    padding: 30px;
+}
+
+.box {
+    display: flex;
+    margin: 20px auto;
+    width: 700px;
+    height: 700px;
+    background: aqua;
+    justify-content: space-between;
+    align-content: space-evenly;
+    flex-wrap: wrap;
+    align-items: center;
+    border-radius: 30px;
+}
+
+.item {
+    display: flex;
+    width: 200px;
+    height: 200px;
+    border-radius: 30px;
+    justify-content: center;
+    align-items: center;
+    color: yellow;
+    background-image: url(https://www.autostrada.uz/wp-content/uploads/2023/08/honda-crider-v-kitae-mozhno-kupit-za-12-tysyach.jpeg);
+    background-position: center;
+    font-size: 50px;
+}
+
+
+.left{
+    display: inline-block;
+    
+}
+
+
+
+
